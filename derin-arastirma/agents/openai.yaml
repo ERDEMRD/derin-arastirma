@@ -1,4 +1,4 @@
 interface:
   display_name: "Derin Araştırma"
-  short_description: "Amaca göre kanıt ve kaynak ağırlığı seçer"
-  default_prompt: "Use $derin-arastirma to research this topic with an adaptive national and international evidence portfolio."
+  short_description: "Konuya göre kanıt ve rapor yapısı seçer"
+  default_prompt: "Use $derin-arastirma to build an evidence-weighted research report whose structure reflects the subject’s distinctive features."
